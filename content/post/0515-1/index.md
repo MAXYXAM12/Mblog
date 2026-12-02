@@ -27,6 +27,12 @@ weight: 1       # You can add weight to some posts to override the default sorti
 
 ## 下载
 
+Roon 2.75(1727)：
+
+```bash
+magnet:?xt=urn:btih:7939526DEE661F77B99713B6324F9E8A11EF7434&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=Roon%202.75%20Build%201727%20x64%20%5B2026%2C%20Multi%20%2B%20RUS%5D
+```
+
 Roon 2.70(1671)：
 
 ```bash
